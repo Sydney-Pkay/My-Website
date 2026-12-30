@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page not found.">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+    <meta property="og:title" content="Page Not Found | Sydney Kwesi Nyarko, PMP®">
+    <meta property="og:description" content="Page not found.">
+    <meta property="og:type" content="website">
+    <title>Page Not Found | Sydney Kwesi Nyarko, PMP®</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        document.documentElement.classList.add('js');
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-700 dark:text-slate-300 antialiased bg-white dark:bg-slate-900">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-charcoal focus:px-4 focus:py-2 focus:rounded-md focus:shadow-lg">Skip to content</a>
+
+    <header class="fixed w-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 z-50 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg viewBox="0 0 40 40" class="h-10 w-10 transition-transform duration-300 group-hover:scale-105" role="img" aria-label="SN monogram logo">
+                        <rect width="40" height="40" rx="8" fill="#d97706"/>
+                        <text x="20" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="15" fill="#ffffff">SN</text>
+                    </svg>
+                    <span class="text-lg font-bold text-charcoal dark:text-white tracking-tight">
+                        Sydney K. Nyarko, <span class="text-amber-600 dark:text-amber-500">PMP®</span>
+                    </span>
+                </a>
+
+                <nav class="hidden md:flex space-x-8" aria-label="Main Navigation">
+                    <a href="index.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Home</a>
+                    <a href="services.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Services</a>
+                    <a href="projects.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Projects</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">About</a>
+                    <a href="credentials.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Credentials</a>
+                    <a href="contact.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Contact</a>
+                </nav>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-md text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-amber-600 hover:bg-amber-700 transition shadow-sm hover:shadow-md transform hover:-translate-y-0.5 duration-200">
+                        Discuss an Engagement
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center gap-2">
+                    <button id="theme-toggle-mobile" class="p-2 rounded-md text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="p-2 text-charcoal dark:text-white hover:text-amber-600 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Projects</a>
+                <a href="about.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">About</a>
+                <a href="credentials.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Credentials</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="pt-32 pb-14 bg-charcoal dark:bg-slate-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Page not found</h1>
+                <p class="text-lg text-slate-300 max-w-3xl leading-relaxed">The page you are looking for doesn’t exist or has been moved.</p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white dark:bg-slate-950">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-6xl font-bold text-amber-600 dark:text-amber-500 mb-6">404</p>
+                <a href="index.html" class="inline-flex justify-center items-center px-6 py-3.5 border border-transparent text-base font-semibold rounded-md text-white bg-amber-600 hover:bg-amber-700 transition shadow-md">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-2" aria-hidden="true"></i> Back to Home
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-charcoal dark:bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm">© <span id="year"></span> Sydney Kwesi Nyarko, PMP®. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/sydney-nyarko/" target="_blank" rel="noopener noreferrer" class="text-sm hover:text-white transition flex items-center">
+                        <i data-lucide="linkedin" class="w-4 h-4 mr-1" aria-hidden="true"></i> LinkedIn
+                    </a>
+                    <a href="mailto:nyarko.sydney1@gmail.com" class="text-sm hover:text-white transition flex items-center">
+                        <i data-lucide="mail" class="w-4 h-4 mr-1" aria-hidden="true"></i> Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+*:focus-visible {
+    outline: 2px solid #d97706;
+    outline-offset: 2px;
+}
+
+body, div, nav, section, article, footer {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Reveal animations only apply when JS is available, so content
+   stays visible if scripts fail to load. */
+.js .reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.js .reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

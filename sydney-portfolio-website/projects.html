@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selected projects: OpenEMB, AssignmentX, and MPAP - technology, data, and education initiatives with documented outcomes.">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+    <meta property="og:title" content="Projects | Sydney Kwesi Nyarko, PMP®">
+    <meta property="og:description" content="Selected projects: OpenEMB, AssignmentX, and MPAP - technology, data, and education initiatives with documented outcomes.">
+    <meta property="og:type" content="website">
+    <title>Projects | Sydney Kwesi Nyarko, PMP®</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        document.documentElement.classList.add('js');
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-700 dark:text-slate-300 antialiased bg-white dark:bg-slate-900">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-charcoal focus:px-4 focus:py-2 focus:rounded-md focus:shadow-lg">Skip to content</a>
+
+    <header class="fixed w-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 z-50 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg viewBox="0 0 40 40" class="h-10 w-10 transition-transform duration-300 group-hover:scale-105" role="img" aria-label="SN monogram logo">
+                        <rect width="40" height="40" rx="8" fill="#d97706"/>
+                        <text x="20" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="15" fill="#ffffff">SN</text>
+                    </svg>
+                    <span class="text-lg font-bold text-charcoal dark:text-white tracking-tight">
+                        Sydney K. Nyarko, <span class="text-amber-600 dark:text-amber-500">PMP®</span>
+                    </span>
+                </a>
+
+                <nav class="hidden md:flex space-x-8" aria-label="Main Navigation">
+                    <a href="index.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Home</a>
+                    <a href="services.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Services</a>
+                    <a href="projects.html" aria-current="page" class="text-sm font-medium text-amber-600 dark:text-amber-500 transition">Projects</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">About</a>
+                    <a href="credentials.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Credentials</a>
+                    <a href="contact.html" class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-500 transition">Contact</a>
+                </nav>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-md text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <a href="contact.html" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-amber-600 hover:bg-amber-700 transition shadow-sm hover:shadow-md transform hover:-translate-y-0.5 duration-200">
+                        Discuss an Engagement
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center gap-2">
+                    <button id="theme-toggle-mobile" class="p-2 rounded-md text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="p-2 text-charcoal dark:text-white hover:text-amber-600 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Services</a>
+                <a href="projects.html" aria-current="page" class="block px-3 py-2 text-base font-semibold text-amber-700 dark:text-amber-500 bg-amber-50 dark:bg-amber-900/20 rounded-md">Projects</a>
+                <a href="about.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">About</a>
+                <a href="credentials.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Credentials</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-amber-600 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-md">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="pt-32 pb-14 bg-charcoal dark:bg-slate-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Selected Projects</h1>
+                <p class="text-lg text-slate-300 max-w-3xl leading-relaxed">Technology, data, and education initiatives I have coordinated, focusing on methodology, documented outcomes, and scalable impact.</p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="space-y-12">
+                    <article class="bg-white dark:bg-slate-950 rounded-lg shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-md transition-all duration-300 reveal-on-scroll">
+                        <div class="relative">
+                            <img src="assets/img/project-openemb.jpg" alt="Students completing assessment sheets while a teacher scans answer sheets into a results dashboard" width="1536" height="1024" loading="lazy" class="w-full h-56 sm:h-72 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" aria-hidden="true"></div>
+                        </div>
+                        <div class="p-8 lg:p-10">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold rounded-full uppercase tracking-wide">Open Source</span>
+                                <span class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-400 text-xs font-semibold rounded-full uppercase tracking-wide">Data & AI</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-charcoal dark:text-white mb-2">OpenEMB (Open Educational Monitoring Board)</h3>
+                            <p class="text-sm font-medium text-amber-700 dark:text-amber-500 mb-6">Role: Project Manager</p>
+
+                            <div class="grid md:grid-cols-2 gap-8 mb-6">
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Context & Problem</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Educational institutions lacked scalable, data-driven methods to identify student learning gaps. Manual assessment grading was slow and prone to delays in feedback.</p>
+
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Delivery Approach</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400">Coordinated a 10-person cross-functional team across research, design, planning, development, testing, and pilot activities. Integrated AI/ML, OMR, and OCR workflows to automate assessment processing and generate actionable insights.</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Verified Results</h4>
+                                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Processed <strong>11,000+</strong> assessments.</li>
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Piloted across <strong>~80</strong> private and government schools.</li>
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Follow-up assessment findings indicated a <strong>~15–20% performance improvement</strong> (correlated outcome of the broader targeted intervention).</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pt-6 border-t border-slate-100 dark:border-slate-800">
+                                <p class="text-sm text-slate-500 dark:text-slate-500 italic mb-4">Constraints & Lessons: Ensuring reliable hardware (scanners) in low-resource school environments was a critical dependency. Future iterations require offline-first capabilities.</p>
+                                <a href="contact.html" class="text-sm font-semibold text-amber-700 dark:text-amber-500 hover:text-amber-800 dark:hover:text-amber-400 inline-flex items-center transition-colors">
+                                    Discuss this methodology <i data-lucide="arrow-right" class="w-4 h-4 ml-1" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="bg-white dark:bg-slate-950 rounded-lg shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-md transition-all duration-300 reveal-on-scroll">
+                        <div class="relative">
+                            <img src="assets/img/project-assignmentx.jpg" alt="Two students working through maths exercises together on a tablet alongside a workbook" width="1536" height="1024" loading="lazy" class="w-full h-56 sm:h-72 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" aria-hidden="true"></div>
+                        </div>
+                        <div class="p-8 lg:p-10">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold rounded-full uppercase tracking-wide">EdTech</span>
+                                <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-400 text-xs font-semibold rounded-full uppercase tracking-wide">Digital Product</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-charcoal dark:text-white mb-2">AssignmentX</h3>
+                            <p class="text-sm font-medium text-amber-700 dark:text-amber-500 mb-6">Role: Product Lead & Project Coordinator</p>
+
+                            <div class="grid md:grid-cols-2 gap-8 mb-6">
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Context & Problem</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Students required supplementary, engaging digital resources to complement traditional Assignment Maths Workbooks, particularly for remote or self-paced learning.</p>
+
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Delivery Approach</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400">Led product planning, feature prioritization, and pilot rollout. Translated learner and teacher needs into actionable product requirements. Coordinated with developers to ensure the platform complemented classroom instruction.</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Verified Results</h4>
+                                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Reached <strong>400+</strong> students during initial rollout phases.</li>
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Successfully targeted JHS 1–3 and Grades 4–6, with later expansion of video content to Grades 4–9.</li>
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Established a sustainable feedback loop between educators and the development team.</li>
+                                    </ul>
+                                    <p class="text-xs text-slate-500 dark:text-slate-500 mt-3">*Metric reflects students reached during pilot/rollout; not equated to verified daily active users or standardized learning outcomes.</p>
+                                </div>
+                            </div>
+                            <div class="pt-6 border-t border-slate-100 dark:border-slate-800">
+                                <a href="contact.html" class="text-sm font-semibold text-amber-700 dark:text-amber-500 hover:text-amber-800 dark:hover:text-amber-400 inline-flex items-center transition-colors">
+                                    Discuss product coordination <i data-lucide="arrow-right" class="w-4 h-4 ml-1" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="bg-white dark:bg-slate-950 rounded-lg shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-md transition-all duration-300 reveal-on-scroll">
+                        <div class="relative">
+                            <img src="assets/img/project-mpap.jpg" alt="A tutor guiding a small group of students through algebra at a whiteboard during a maths bootcamp" width="1536" height="1024" loading="lazy" class="w-full h-56 sm:h-72 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" aria-hidden="true"></div>
+                        </div>
+                        <div class="p-8 lg:p-10">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold rounded-full uppercase tracking-wide">Programme Management</span>
+                                <span class="px-3 py-1 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-400 text-xs font-semibold rounded-full uppercase tracking-wide">Education</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-charcoal dark:text-white mb-2">MPAP (Maths Proficiency Acceleration Programme)</h3>
+                            <p class="text-sm font-medium text-amber-700 dark:text-amber-500 mb-6">Role: Programme Coordination</p>
+
+                            <div class="grid md:grid-cols-2 gap-8 mb-6">
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Context & Problem</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Isolated educational interventions often fail to create sustained improvement. There was a need to connect assessment data directly to targeted instructional support.</p>
+
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Delivery Approach</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400">Coordinated the integration of AssignmentX, OpenEMB assessment-based diagnosis, and targeted mathematics bootcamps. Positioned performance data as a core tool for instructional decision-making.</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-charcoal dark:text-white uppercase tracking-wide mb-2">Verified Results</h4>
+                                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Successfully aligned assessment diagnostics with subsequent bootcamp curricula.</li>
+                                        <li class="flex items-start"><i data-lucide="check-circle" class="w-4 h-4 text-amber-600 dark:text-amber-500 mr-2 mt-0.5 flex-shrink-0" aria-hidden="true"></i> Facilitated targeted mathematics support based on identified, data-verified learning gaps.</li>
+                                    </ul>
+                                    <p class="text-xs text-slate-500 dark:text-slate-500 mt-3">*Programme outcomes are the result of combined interventions; the platform served as the diagnostic coordination layer.</p>
+                                </div>
+                            </div>
+                            <div class="pt-6 border-t border-slate-100 dark:border-slate-800">
+                                <a href="contact.html" class="text-sm font-semibold text-amber-700 dark:text-amber-500 hover:text-amber-800 dark:hover:text-amber-400 inline-flex items-center transition-colors">
+                                    Discuss programme coordination <i data-lucide="arrow-right" class="w-4 h-4 ml-1" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-500 mt-8">Photographs are illustrative of the programme contexts.</p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-charcoal dark:bg-slate-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Have a project that needs disciplined execution?</h2>
+                    <p class="text-slate-300">I reply within one business day.</p>
+                </div>
+                <a href="contact.html" class="inline-flex justify-center items-center px-6 py-3.5 border border-transparent text-base font-semibold rounded-md text-charcoal bg-amber-500 hover:bg-amber-400 transition shadow-md hover:shadow-lg transform hover:-translate-y-0.5 duration-200 whitespace-nowrap">
+                    Discuss an Engagement <i data-lucide="arrow-right" class="w-4 h-4 ml-2" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-charcoal dark:bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm">© <span id="year"></span> Sydney Kwesi Nyarko, PMP®. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/sydney-nyarko/" target="_blank" rel="noopener noreferrer" class="text-sm hover:text-white transition flex items-center">
+                        <i data-lucide="linkedin" class="w-4 h-4 mr-1" aria-hidden="true"></i> LinkedIn
+                    </a>
+                    <a href="mailto:nyarko.sydney1@gmail.com" class="text-sm hover:text-white transition flex items-center">
+                        <i data-lucide="mail" class="w-4 h-4 mr-1" aria-hidden="true"></i> Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
